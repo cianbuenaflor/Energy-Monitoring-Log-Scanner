@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>DOLE Energy Monitoring Log Scanner</title>
+    <meta name="name" content="DOLE Energy Monitoring Log Scanner" />
+    <meta name="application-name" content="DOLE Energy Monitoring Log Scanner" />
+    <meta name="apple-mobile-web-app-title" content="DOLE Energy Log" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#0b0f19" />
+    <link rel="apple-touch-icon" href="/dole_logo.jpg" />
+    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js').catch(function(err) {
+            console.log('ServiceWorker registration failed: ', err);
+          });
+        });
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

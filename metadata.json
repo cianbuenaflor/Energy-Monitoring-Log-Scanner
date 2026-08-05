@@ -1,0 +1,10 @@
+{
+  "name": "Remix Energy Monitoring Log Scanner",
+  "description": "Real-time energy logging, slot status tracking, and feeder telemetry monitoring for industrial control environments.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amber-500: #FAD258;
+  --color-amber-400: #FBDC79;
+  --color-amber-300: #FDE79A;
+  --color-amber-600: #E5BC3B;
+  --color-amber-700: #C39E23;
+  --color-amber-800: #987A12;
+  --color-amber-900: #6B540A;
+  --color-amber-950: #423303;
+
+  --color-yellow-500: #FAD258;
+  --color-yellow-400: #FBDC79;
+  --color-yellow-300: #FDE79A;
+  --color-yellow-600: #E5BC3B;
+
+  --color-brand-accent: #FAD258;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased selection:bg-[#FAD258] selection:text-slate-950;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+

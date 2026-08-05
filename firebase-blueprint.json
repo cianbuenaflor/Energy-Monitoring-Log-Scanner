@@ -1,0 +1,65 @@
+{
+  "entities": {
+    "profiles": {
+      "title": "User Profiles",
+      "description": "User profiles for operators and admins",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "full_name": { "type": "string" },
+        "role": { "type": "string" },
+        "assigned_shift": { "type": "string" },
+        "is_active": { "type": "boolean" },
+        "created_at": { "type": "string" },
+        "updated_at": { "type": "string" }
+      },
+      "required": ["id", "username", "role"]
+    },
+    "passwords": {
+      "title": "User Passwords",
+      "description": "Stored user passwords keyed by username",
+      "type": "object",
+      "properties": {
+        "username": { "type": "string" },
+        "password": { "type": "string" }
+      },
+      "required": ["username"]
+    },
+    "readings": {
+      "title": "Energy Readings",
+      "description": "Hourly energy reading logs",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "operational_date": { "type": "string" },
+        "slot_hour": { "type": "string" },
+        "status": { "type": "string" },
+        "submitted_by": { "type": "string" },
+        "approved_values_json": { "type": "object" }
+      },
+      "required": ["id", "operational_date", "slot_hour"]
+    },
+    "activityLogs": {
+      "title": "Activity Logs",
+      "description": "System audit activity logs",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "user_id": { "type": "string" },
+        "action": { "type": "string" },
+        "created_at": { "type": "string" }
+      },
+      "required": ["id", "action"]
+    },
+    "settings": {
+      "title": "System Settings",
+      "description": "Global system configurations and feeder settings",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "storeSourceImages": { "type": "boolean" }
+      }
+    }
+  }
+}

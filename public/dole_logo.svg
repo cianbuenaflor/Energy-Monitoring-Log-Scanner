@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" height="100%">
+  <!-- Background Container -->
+  <rect width="600" height="320" rx="28" fill="#FFFFFF" />
+  
+  <g transform="translate(15, 15)">
+    <!-- Blue Bottom Bar -->
+    <rect x="35" y="225" width="500" height="32" fill="#00529C" rx="2" />
+    
+    <!-- Red Wordmark Group -->
+    <g fill="#E21A22">
+      <!-- 'D' -->
+      <path d="M 35,25 H 135 C 205,25 235,60 235,125 C 235,190 205,225 135,225 H 35 Z M 85,68 V 182 H 130 C 170,182 183,160 183,125 C 183,90 170,68 130,68 Z" />
+      
+      <!-- 'o' -->
+      <path d="M 285,65 C 326.5,65 360,98.5 360,140 C 360,181.5 326.5,215 285,215 C 243.5,215 210,181.5 210,140 C 210,98.5 243.5,65 285,65 Z M 285,100 C 262.9,100 245,117.9 245,140 C 245,162.1 262.9,180 285,180 C 307.1,180 325,162.1 325,140 C 325,117.9 307.1,100 285,100 Z" />
+      
+      <!-- 'l' -->
+      <path d="M 368,20 C 388,20 405,20 405,40 V 225 H 355 V 65 C 355,40 360,20 368,20 Z" />
+      
+      <!-- 'e' -->
+      <path d="M 415,140 C 415,92 448,70 488,70 C 528,70 550,98 550,140 H 460 C 462,175 478,190 498,190 C 518,190 528,178 532,160 H 552 C 545,198 520,215 490,215 C 448,215 415,188 415,140 Z M 460,118 H 510 C 506,96 496,88 485,88 C 472,88 463,96 460,118 Z" />
+    </g>
+    
+    <!-- Yellow Sunburst (Center at 285, 140) -->
+    <g fill="#FFD100">
+      <!-- Inner Sun Ring / Disk -->
+      <circle cx="285" cy="140" r="32" />
+      
+      <!-- Radiating Sharp Rays -->
+      <polygon points="285,108 281,30 289,30" />
+      <polygon points="285,172 281,250 289,250" />
+      <polygon points="253,140 175,136 175,144" />
+      <polygon points="317,140 395,136 395,144" />
+      
+      <polygon points="262,117 190,70 197,63" />
+      <polygon points="308,163 380,210 373,217" />
+      <polygon points="308,117 380,70 373,63" />
+      <polygon points="262,163 190,210 197,217" />
+      
+      <polygon points="271,111 220,45 229,41" />
+      <polygon points="299,169 350,235 341,239" />
+      <polygon points="299,111 350,45 341,41" />
+      <polygon points="271,169 220,235 229,239" />
+      
+      <polygon points="256,128 180,95 183,86" />
+      <polygon points="314,152 390,185 387,194" />
+      <polygon points="314,128 390,95 387,86" />
+      <polygon points="256,152 180,185 183,194" />
+      
+      <polygon points="278,109 248,35 256,32" />
+      <polygon points="292,171 322,245 314,248" />
+      <polygon points="292,109 322,35 314,32" />
+      <polygon points="278,171 248,245 256,248" />
+    </g>
+
+    <!-- Center Cutout Hole in White -->
+    <circle cx="285" cy="140" r="18" fill="#FFFFFF" />
+
+    <!-- Registered Symbol ® -->
+    <text x="535" y="215" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#00529C">®</text>
+  </g>
+</svg>

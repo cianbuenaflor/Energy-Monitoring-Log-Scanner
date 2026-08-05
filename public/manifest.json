@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "DOLE Energy Monitoring Log Scanner",
+  "short_name": "DOLE Energy",
+  "description": "Digital hourly energy log monitoring scanner for power metering readings",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/dole_logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/dole_logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/dole_logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
